@@ -1,0 +1,16 @@
+.app-gallery {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+}
+
+img {
+    height: 13.5em;
+    width: 24em;
+    margin: 2em;
+    border: 0.4em solid black;
+}
+
+.space {
+    height: 3em;
+}
