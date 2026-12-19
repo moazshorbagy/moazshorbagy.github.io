@@ -1,70 +1,267 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
-        integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
-    <link rel="stylesheet" href="style.css">
-    <title>Wohoo</title>
+<meta charset="utf-8">
+<title>Moaz Elshorbagy</title>
+<meta name="description" content="Moaz Elshorbagy, a software engineer in Cairo. Cloud infrastructure on AWS, custom CRMs and web apps.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Moaz Elshorbagy">
+<meta property="og:description" content="Software engineer in Cairo. Cloud infrastructure on AWS, custom CRMs and web apps.">
+<meta property="og:url" content="https://moazshorbagy.github.io/">
+<link rel="canonical" href="https://moazshorbagy.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23ffdf3d'/%3E%3Ctext x='32' y='46' font-family='Arial,sans-serif' font-size='40' font-weight='700' text-anchor='middle' fill='%23141414'%3EM%3C/text%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600&family=Noto+Naskh+Arabic:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#141414,#f4f4f2);--soft:light-dark(#555,#b5b5b0);--rule:light-dark(#dcdcd8,#383836);--mark:#ffdf3d;--on:#141414;--cut:#d4213d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Alexandria,system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:600;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:clamp(22px,2.4vw,28px);font-weight:600;line-height:1.2}
+a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:3px}
+a:focus-visible{outline:3px solid var(--cut);outline-offset:3px}
+.cols{display:grid;gap:24px 56px}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:minmax(0,10.5em) minmax(0,1fr);gap:16px;padding-block:11px;border-bottom:1px solid var(--rule)}
+.rows li:last-child{border-bottom:0}.rows b{font-weight:600}.rows span{color:var(--soft)}
+@media(min-width:860px){.cols{grid-template-columns:1fr 1fr}.g2,.g3{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}.g3{grid-template-columns:repeat(3,1fr);column-gap:40px}.g2 li,.g3 li{border-bottom:0;border-top:1px solid var(--rule)}.g3 li{grid-template-columns:minmax(0,1fr);gap:2px;align-content:start}}
+@media(max-width:600px){.rows li{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
-
 <body>
+<style>
+header .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;column-gap:20px;padding-block:10px}
+header a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+header a:hover{text-decoration:underline}
+header b{font-weight:600}nav{display:flex;gap:20px}
+@media(max-width:480px){header .in{column-gap:12px}nav{gap:12px;font-size:14px}}
+.hero{display:grid;gap:20px 48px;padding-block:clamp(28px,5vw,64px) clamp(28px,4vw,52px)}
+.hero h1{font-size:clamp(34px,5vw,52px)}
+.hero p{max-width:52ch;color:var(--soft);font-size:17px}
+@media(min-width:860px){.hero{grid-template-columns:1fr 1fr;align-items:end}}
+</style>
+<header><div class="in"><a href="#top"><b>Moaz Elshorbagy</b></a><nav aria-label="Main"><a href="#work">Work</a><a href="#freelance">Freelance</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<div class="in hero">
+<h1>I build cloud infrastructure and custom CRMs</h1>
+<p>I’m a software engineer based in Cairo, with 5+ years of experience. By day I build and run cloud infrastructure on AWS. I also take on freelance projects: custom CRMs, websites and web apps.</p>
+</div>
 
-    <nav class="navbar navbar-expand-lg navbar-light bg-light">
-        <a class="navbar-brand" href="#">Wohoo</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
-            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav">
-                <li class="nav-item active">
-                    <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#">Features</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#">Eslam</a>
-                </li>
-            </ul>
-        </div>
-    </nav>
+<style>
+.scan{background:var(--mark);color:var(--on);overflow:hidden}
+.scan figure{margin:0 auto;padding-block:clamp(20px,3vw,36px)}
+.word{position:relative;width:max-content;margin:auto;padding-bottom:40px}
+.word>span{display:block;font:600 clamp(130px,30vw,330px)/1.12 "Noto Naskh Arabic","Geeza Pro","Times New Roman",serif}
+.word i{position:absolute;top:0;bottom:0;border-left:2px solid var(--cut);font:400 15px/1 Alexandria,system-ui,sans-serif}
+.word i:last-child{border-right:2px solid var(--cut)}
+.word i b{position:absolute;bottom:4px;left:0;right:0;text-align:center;font-weight:600}
+figcaption{max-width:56ch;margin:18px auto 0;text-align:center}
+</style>
+<section class="scan" aria-label="Illustration"><figure class="in">
+<div class="word" id="word"><span id="ar" lang="ar" dir="rtl">معاذ</span></div>
+<figcaption>My first name in Arabic, letter by letter. It reads from right to left.</figcaption>
+</figure></section>
 
-    <div class="app-gallery">
-        <img src="imgs/1.png" onclick="openRandomWiki()">
-        <img src="imgs/3.jpg" onclick="openRandomWiki()">
-        <img src="imgs/5.png" onclick="openRandomWiki()">
-        <img src="imgs/7.png" onclick="openRandomWiki()">
-        <img src="imgs/9.png" onclick="openRandomWiki()">
-        <img src="imgs/11.png" onclick="openRandomWiki()">
-        <img src="imgs/13.png" onclick="openRandomWiki()">
-        <img src="imgs/15.png" onclick="openRandomWiki()">
-    </div>
+<style>
+#work{padding-block:clamp(48px,7vw,96px)}
+#work h2{margin-bottom:clamp(24px,3vw,40px)}
+article{padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--rule)}
+article:last-child{padding-bottom:0}
+.meta{color:var(--soft);font-size:15px;margin:6px 0 14px}
+article p{max-width:58ch}.soft{color:var(--soft);margin-top:12px}
+article .rows{margin-top:10px}.wide{grid-column:1/-1}
+.go{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;font-weight:600}
+.cost,.board,.sec{background:var(--mark);color:var(--on);padding:clamp(18px,3vw,34px)}
+.cost,.sec{display:grid;align-content:center;gap:8px}.sec{gap:12px}
+.sec svg{display:block;width:100%;height:auto}.sec p,.board p{font-size:15px}
+.big{font-size:clamp(88px,13vw,150px);font-weight:600;line-height:.9;letter-spacing:-.04em}
+.what{font-size:clamp(20px,2.2vw,26px);font-weight:600;line-height:1.2;margin-bottom:12px}
+.bar{display:grid;grid-template-columns:4.2em minmax(0,1fr);align-items:center;gap:12px;font-size:15px;font-weight:600}
+.bar i{display:block;height:28px;background:var(--on)}.bar+.bar i{background:var(--cut)}
+.note{margin-top:12px;font-size:15px}
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start;align-content:center;overflow:hidden}
+.col{display:grid;gap:10px}
+.col b{font-size:14px;font-weight:600;line-height:1.25}
+.card{position:relative;display:grid;gap:8px;padding:11px 11px 13px;background:#fff;border:2.5px solid var(--on);border-radius:8px}
+.card i{height:7px;width:70%;border-radius:4px;background:var(--on)}
+.card i+i{width:45%;opacity:.3}
+.card u{height:13px;width:36%;border-radius:7px;background:var(--on)}
+.late u{background:var(--cut)}
+.drag{z-index:1;transform:translate(38%,-8px) rotate(-5deg);box-shadow:7px 8px 0 var(--on)}
+.drag svg{position:absolute;right:-8px;bottom:-16px;width:30px;height:30px;transform:rotate(5deg)}
+.slot{min-height:74px;border:2.5px dashed var(--on);border-radius:8px}
+.board p{grid-column:1/-1;margin-top:6px}
+@media(max-width:600px){.col b{display:flex;align-items:end;min-height:2.5em}}
+</style>
+<section id="work"><div class="in">
+<h2>Selected work</h2>
 
-    <div class="space"></div>
+<article class="cols">
+<div>
+<h3>Infrastructure software engineer</h3>
+<p class="meta">A US-based AI company · Remote · Dec 2022 to present</p>
+<p>I build and run backend services in Go on AWS and Kubernetes (EKS), designed to recover cleanly from crashes, retries and restarts.</p>
+<ul class="rows">
+<li><b>CI/CD</b><span>Tooling for new services: merge queues, image builds, release metrics and alerts for poison commits.</span></li>
+<li><b>Observability</b><span>Logs, metrics and tracing with OpenTelemetry, Datadog and Observe, plus tests that keep secrets out of the data.</span></li>
+<li><b>Testing</b><span>Fault-injection, integration and soak tests that run the real services together.</span></li>
+<li><b>Design and docs</b><span>Design proposals, decision records, runbooks and deployment guides that teams work from.</span></li>
+</ul>
+</div>
+<div class="cost">
+<p class="big">75%</p>
+<p class="what">lower observability costs</p>
+<div class="bar"><span>Before</span><i style="width:100%"></i></div>
+<div class="bar"><span>After</span><i style="width:25%"></i></div>
+<p class="note">Part of a wider cut in cloud costs, through compute right-sizing, contract negotiation, better retention policies and central cost tracking in Grafana.</p>
+</div>
+</article>
 
-    <nav class="navbar fixed-bottom navbar-light bg-light">
-        <a class="navbar-brand" href="#">Wohoo Inc.</a>
-    </nav>
+<article class="cols">
+<div>
+<h3>Custom CRM platform</h3>
+<p class="meta">Design and development lead · 2025</p>
+<p>A modular CRM in Django and Angular. A company with millions in annual sales uses it in production to manage its operations.</p>
+<p class="soft">It has role-based access, secure APIs and Microsoft single sign-on through MSAL. The frontend uses lazy-loaded modules, custom theming and NgRx state management. It runs on Google Cloud, with CI/CD pipelines on GitHub Actions.</p>
+<p class="soft">A separate demo with sample data, a sales CRM for a fictional solar installer, is open for anyone to try.</p>
+<a class="go" href="https://moazshorbagy.github.io/crm-demo/">Open the CRM demo</a>
+</div>
+<div class="board" role="img" aria-label="Drawing of a sales pipeline board with deal cards in three stages. One card is being dragged to the next stage.">
+<div class="col"><b>New lead</b><div class="card"><i></i><i></i><u></u></div><div class="card late"><i></i><i></i><u></u></div><div class="card"><i></i><i></i><u></u></div></div>
+<div class="col"><b>Site visit</b><div class="card"><i></i><i></i><u></u></div><div class="card drag"><i></i><i></i><u></u><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2v17l4.5-4 3 6.5 2.7-1.2-2.9-6.3h6.2z" fill="#141414" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></div></div>
+<div class="col"><b>Proposal sent</b><div class="card"><i></i><i></i><u></u></div><div class="slot"></div></div>
+<p>From the demo: drag a deal to its next stage.</p>
+</div>
+</article>
 
-    <script>
-        function openRandomWiki() {
-            window.open('https://en.wikipedia.org/wiki/Special:Random', '_blank');
-        }
-    </script>
+<article class="cols">
+<div>
+<h3>Anchor design software</h3>
+<p class="meta">Calculations and product data · Since Oct 2026</p>
+<p>A browser app for structural engineers and installers. They design anchor fastenings in concrete to EN 1992-4 and print a calculation report. It is built for a company that sells mechanical and chemical anchors.</p>
+<p class="soft">It covers mechanical and bonded anchors, base plates with standard or custom layouts, and load combinations, with 2D drawings and a 3D view.</p>
+<p class="soft">I’m responsible for the calculations and the product data. A colleague built the first version of the interface. The stack is TypeScript, Angular, three.js and Firebase.</p>
+</div>
+<div class="sec">
+<svg viewBox="0 0 500 296" role="img" aria-label="Section drawing of an anchor in concrete under a tension load, with the concrete cone and the embedment depth marked" fill="none" stroke="#141414" stroke-linejoin="round">
+<rect x="10" y="140" width="480" height="146" fill="#fff" stroke-width="4"/>
+<path d="M100 142L250 240 400 142" fill="#d4213d" fill-opacity=".13" stroke="#d4213d" stroke-width="4" stroke-dasharray="11 8"/>
+<rect x="176" y="124" width="148" height="16" fill="#141414" stroke="none"/>
+<path d="M250 96V240" stroke-width="9"/>
+<path d="M243 224h14l6 16h-26z" fill="#141414" stroke="none"/>
+<rect x="237" y="106" width="26" height="18" rx="2" fill="#141414" stroke="none"/>
+<path d="M250 88V38" stroke="#d4213d" stroke-width="6"/><path d="M250 16l14 26h-28z" fill="#d4213d" stroke="none"/>
+<path d="M425 142V240M416 142h18M416 240h18" stroke-width="2.5"/>
+<path d="M268 240H412" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M92 106L128 156" stroke-width="2"/>
+<g fill="#141414" stroke="none" font-family="Alexandria,system-ui,sans-serif" font-size="22" font-weight="600"><text x="272" y="52">Tension</text><text x="12" y="96">Concrete cone</text><text x="438" y="198">hef</text></g>
+</svg>
+<p>One of the checks: a concrete cone breaking out under tension. A deeper embedment (hef) gives a wider cone.</p>
+</div>
+<ul class="rows g2 wide">
+<li><b>Engine</b><span>EN 1992-4 checks in plain TypeScript with no UI dependencies: tension, shear and combined loading, seismic and fire cases, and post-installed rebar connections to EN 1992-1-1.</span></li>
+<li><b>Traceability</b><span>Every check shows its equation, its clause and the source of each parameter. Each failure mode has unit tests that reproduce a hand calculation.</span></li>
+<li><b>Scope gate</b><span>The app refuses any case the product data does not cover, rather than approximating.</span></li>
+<li><b>Optimiser</b><span>Suggests the smallest anchor and embedment depth that pass every check.</span></li>
+</ul>
+</article>
 
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
-        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
-        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
-        crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
-        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV"
-        crossorigin="anonymous"></script>
+<article class="cols">
+<div>
+<h3>Software engineer</h3>
+<p class="meta">Cairo · Aug 2021 to Nov 2022</p>
+<p>Secure microservices inside a distributed system, kept reliable with unit and load testing.</p>
+</div>
+<ul class="rows">
+<li><b>Billing engine</b><span>Generates thousands of client invoices, which cut manual effort and improved accuracy.</span></li>
+<li><b>Ticketing system</b><span>Streamlined how issues are reported and tracked, and improved response time.</span></li>
+</ul>
+</article>
+</div></section>
+
+<style>
+.inv{background:var(--ink);color:var(--bg);--soft:light-dark(#b9b9b4,#4d4d4a);--rule:light-dark(#40403d,#cfcfca);padding-block:clamp(48px,7vw,96px)}
+.lead{font-size:17px;max-width:56ch;align-self:end}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px 40px;margin-block:clamp(32px,5vw,56px)}
+.svc div{border-top:1px solid var(--rule);padding-top:16px}
+.svc h3{font-size:20px;margin-bottom:8px}.svc p{color:var(--soft)}
+.inv>.in>h3{margin-bottom:14px}
+</style>
+<section id="freelance" class="inv"><div class="in">
+<div class="cols">
+<h2>Freelance work</h2>
+<p class="lead">Alongside my day job, I take on freelance projects. <a href="https://www.linkedin.com/in/moaz-elshorbagy/">Message me on LinkedIn</a> with what you need, and I’ll reply with a plan, a price and a timeline.</p>
+</div>
+<div class="svc">
+<div><h3>Custom CRMs</h3><p>Your sales stages, pipeline, dashboards and user roles, with WhatsApp and email templates. It runs on your own server, with no per-user fees.</p></div>
+<div><h3>Websites and landing pages</h3><p>Built in Next.js and React to load fast and turn visitors into leads.</p></div>
+<div><h3>Fixes for AI-built apps</h3><p>Bugs, security holes, slow pages and failed deployments, fixed so the app is ready to launch.</p></div>
+<div><h3>Web apps and internal tools</h3><p>Dashboards, portals, billing and booking systems, and API integrations.</p></div>
+</div>
+<h3>How a project runs</h3>
+<ul class="rows g3">
+<li><b>Before I start</b><span>A clear fixed price and a timeline.</span></li>
+<li><b>While I build</b><span>A live preview link, so you can follow the progress.</span></li>
+<li><b>At handover</b><span>Tested on mobile and desktop, documented, and the code is yours.</span></li>
+</ul>
+</div></section>
+
+<style>
+#background{padding-block:clamp(48px,7vw,96px)}
+#background h2{margin-bottom:clamp(20px,3vw,36px)}
+</style>
+<section id="background"><div class="in">
+<h2>Background</h2>
+<ul class="rows g2">
+<li><b>Education</b><span>Bachelor of Computer Engineering, Cairo University, 2015 to 2020. Cumulative GPA 3.75, excellent with high honors.</span></li>
+<li><b>Languages</b><span>Go, Python, TypeScript, JavaScript, SQL, Bash, Java, C#, C++</span></li>
+<li><b>Frameworks and APIs</b><span>Django, Angular, React, Next.js, Node.js, gRPC, Protocol Buffers, Pydantic</span></li>
+<li><b>Cloud</b><span>AWS (IAM, S3, Secrets Manager, EKS), Google Cloud, Snowflake, Kubernetes, Helm, Docker, Terraform</span></li>
+<li><b>CI/CD and testing</b><span>GitHub Actions, PyTest, Locust, SonarQube, fault-injection and soak testing</span></li>
+<li><b>Data and observability</b><span>PostgreSQL, MongoDB, OpenTelemetry, Datadog, Observe, Grafana</span></li>
+</ul>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--mark);color:var(--on);padding-block:clamp(40px,6vw,80px)}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{border-bottom:1px solid #14141455}
+footer li a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding-block:14px;text-decoration:none}
+footer li a:hover b{text-decoration:underline}
+footer b{font-weight:600}footer span{overflow-wrap:anywhere}
+footer p{margin-top:14px;max-width:40ch}
+</style>
+<footer id="contact"><div class="in cols">
+<div><h2>Get in touch</h2><p>The best way to reach me is a message on LinkedIn. My code is on GitHub.</p></div>
+<ul>
+<li><a href="https://www.linkedin.com/in/moaz-elshorbagy/"><b>LinkedIn</b><span>in/moaz-elshorbagy</span></a></li>
+<li><a href="https://github.com/moazshorbagy"><b>GitHub</b><span>moazshorbagy</span></a></li>
+</ul>
+</div></footer>
+<script>
+{
+// Measures each letter of the shaped word and draws a labelled slice around it.
+const box=document.getElementById('word'),ar=document.getElementById('ar'),names=['mīm','ʿayn','alif','dhāl'];
+const cut=()=>{
+  box.querySelectorAll('i').forEach(e=>e.remove());
+  const left=box.getBoundingClientRect().left,t=ar.firstChild;
+  const parts=names.map((n,k)=>{const r=document.createRange();r.setStart(t,k);r.setEnd(t,k+1);const b=r.getBoundingClientRect();return{n,x:b.left-left,w:b.width}});
+  if(parts.some(p=>p.w<2))return;
+  for(const p of parts.sort((a,b)=>a.x-b.x)){
+    const i=document.createElement('i'),b=document.createElement('b');
+    b.textContent=p.n;i.style.left=p.x+'px';i.style.width=p.w+'px';i.append(b);box.append(i);
+  }
+};
+cut();
+const ro=new ResizeObserver(cut);ro.observe(ar);
+document.fonts?.ready.then(cut);
+}
+</script>
 </body>
-
 </html>
